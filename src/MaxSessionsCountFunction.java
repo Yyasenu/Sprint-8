@@ -9,7 +9,5 @@ public class MaxSessionsCountFunction implements SleepAnalysisFunction {
     }
 
     @Override
-    public String getName() {
-        return "MaxSleepCount";
-    }
+    public String getName() { return "MaxSleepCount"; }
 }
