@@ -21,7 +21,7 @@ class ChronotypeAnalysisFunctionTest {
         ChronotypeAnalysisFunction func = new ChronotypeAnalysisFunction();
         SleepAnalysisResult result = func.apply(sessions);
 
-        assertEquals("Хронотип пользователя", result.getDescription());
+        assertEquals("Хронотип пользователя:", result.getDescription());
         assertEquals(Chronotype.LARK, result.getValue());
     }
 
