@@ -32,7 +32,12 @@ public class SleepTrackerApp {
                 .collect(Collectors.toList());
     }
     public static void main(String[] args) {
-        String filePath = "C:\\Users\\yyasenu\\Sprint-8\\src\\file.txt";
+        if (args.length == 0) {
+            System.out.println("Ошибка: не указан путь к файлу лога.");
+            return;
+        }
+
+        String filePath = args[0];
         SleepTrackerApp app = new SleepTrackerApp();
 
         try {
@@ -43,9 +48,9 @@ public class SleepTrackerApp {
                 System.out.println(result);
             }
         } catch (IOException e) {
-            System.out.println("Ошибка чтения файла: " + e.getMessage());
+            System.out.println("Ошибка чтения файла:" + e.getMessage());
         } catch (IllegalArgumentException e) {
-            System.out.println("Ошибка формата данных: " + e.getMessage());
+            System.out.println("Ошибка формата данных:" + e.getMessage());
         }
     }
 }

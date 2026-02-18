@@ -7,7 +7,7 @@ import java.util.List;
     public class SleeplessNightsFunction implements SleepAnalysisFunction {
         public SleepAnalysisResult apply(List<SleepingSession> sessions) {
             if (sessions.isEmpty()) {
-                return new SleepAnalysisResult("Количество бессонных ночей", 0L);
+                return new SleepAnalysisResult("Количество бессонных ночей: ", 0L);
             }
 
             LocalDate startDate = sessions.stream()
@@ -42,7 +42,7 @@ import java.util.List;
                 }
             }
 
-            return new SleepAnalysisResult("Количество бессонных ночей", sleeplessCount);
+            return new SleepAnalysisResult("Количество бессонных ночей: ", sleeplessCount);
         }
 
         @Override
