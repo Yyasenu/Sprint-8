@@ -22,7 +22,7 @@ public class ChronotypeAnalysisFunction implements SleepAnalysisFunction {
         }
 
         Chronotype dominantType = determineDominantChronotype(counts);
-        return new SleepAnalysisResult("Хронотип пользователя", dominantType);
+        return new SleepAnalysisResult("Хронотип пользователя:", dominantType);
     }
 
     @Override

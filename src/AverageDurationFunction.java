@@ -6,9 +6,15 @@ import java.util.List;
 public class AverageDurationFunction implements SleepAnalysisFunction {
     @Override
     public SleepAnalysisResult apply(List<SleepingSession> sessions) {
-        long totalMinutes = sessions.stream().mapToLong(session -> Duration.between(session.getStart(), session.getEnd()).toMinutes()).sum();
-        double aMinutes = (double) totalMinutes / sessions.size();
-        return new SleepAnalysisResult("Средняя продолжительность сна (минут)", Math.round(aMinutes));
+        double averageMinutes  = sessions.stream().
+                mapToLong(session -> Duration.between(
+                        session.getStart(),
+                                session.getEnd())
+                        .toMinutes())
+                .average()
+                .orElse(0.0);
+
+        return new SleepAnalysisResult("Средняя продолжительность сна: ", averageMinutes);
     }
 
     @Override

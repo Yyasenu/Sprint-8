@@ -1,3 +1,5 @@
 public enum Chronotype {
-    OWL, LARK, DOVE
+    OWL,
+    LARK,
+    DOVE
 }

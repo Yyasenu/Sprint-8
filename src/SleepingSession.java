@@ -17,6 +17,6 @@ public class SleepingSession {
 
     @Override
     public String toString() {
-        return "SleepingSession{" + "start=" + start + ", end=" + end + ", quality=" + quality + '}';
+        return "SleepingSession{" + "start =" + start + ", end =" + end + ", quality =" + quality + '}';
     }
 }

@@ -12,6 +12,6 @@ public class SleepAnalysisResult {
 
     @Override
     public String toString() {
-        return description + ":" + value;
+        return description + ": " + value;
     }
 }
